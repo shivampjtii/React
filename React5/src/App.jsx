@@ -9,7 +9,7 @@ const App = () => {
   const [userData, setUserData] = useState([]);
   return (
     <div className='h-screen bg-black text-white'>
-      < Register setFlag={setFlag} setUserData={setUserData} />
+      <Register setFlag={setFlag} setUserData={setUserData} />
       <div className='flex flex-wrap gap-3'>
         {userData.map((e) => {
         return <Card userData={e} />
